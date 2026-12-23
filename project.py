@@ -1,6 +1,8 @@
 from datetime import datetime
 from enum import Enum as PyEnum
 from typing import List, Optional
+import pandas as pd
+
 
 from fastapi import Depends, FastAPI, HTTPException
 from pydantic import BaseModel
